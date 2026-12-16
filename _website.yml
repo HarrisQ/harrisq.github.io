@@ -36,7 +36,7 @@ website:
       # - icon: rss
       #   href: forblog/index.xml
   page-footer:
-    left: "[Harris Quach](https://harrisq.github.io/) © 2026" #"and ForBlog™ by [Harris Quach](https://harrisq.github.io/about.html)"
+    left: "[Harris Quach](https://harrisq.github.io/) © 2026"
     center:
       - icon: github
         text: Github
@@ -46,27 +46,20 @@ website:
         url: https://www.linkedin.com/in/harrisquach/
       - text: "{{< ai google-scholar >}} Google Scholar"
         url: https://scholar.google.com/citations?user=2hH69DkAAAAJ&hl=en  
-      # - icon: twitter
-      #   href: https://twitter.com/ForBo7_
-      # - icon: brush
-      #   href: https://www.artstation.com/forbo7
-      # - icon: envelope
-      #   href: mailto:salmananaqvii+forblog@gmail.com
-      # - icon: rss
-      #   href: forblog/index.xml
-    right: "[Feedback](https://harrisq.github.io/feedback.html) | Website made with [Quarto](https://quarto.org/)"
+    right: "Website made with [Quarto](https://quarto.org/)"
   open-graph:
     description: "Harris Quach — Assistant Professor, Center for Biostatistics and Epidemiology at Temple University, developing dimension reduction methods for biomedical and functional data."
     image: images/profile_4_2.jpg
-  comments:
-    giscus:
-      repo: HarrisQ/harrisq.github.io
-      # repo-id: R_kgDOICXnAA
-      category: Giscus Comments
-      category-id: DIC_kwDOICXnAM4CR8YX
-      mapping: title
-      reactions-enabled: true
-      loading: lazy
-      input-position: top
-      theme: preferred_color_scheme
+  # Comments (giscus) are off: the old settings pointed at the template
+  # author's discussion category. To turn them on for this repo: enable
+  # Discussions in the repo settings, install https://github.com/apps/giscus,
+  # get repo-id and category-id from https://giscus.app, then restore:
+  # comments:
+  #   giscus:
+  #     repo: HarrisQ/harrisq.github.io
+  #     repo-id: <from giscus.app>
+  #     category: Giscus Comments
+  #     category-id: <from giscus.app>
+  #     mapping: title
+  #     reactions-enabled: true
   google-analytics: "G-RP3VXX4HME"

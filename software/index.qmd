@@ -1,8 +1,6 @@
 ---
 title: Software #'{{< animate bounceInDown "Extended Topics" duration-faster >}}'
 comments: false
-# margin-header: "[Extended Topics](https://forbo7.github.io/web_apps/) © 2024 by [Salman Naqvi](https://forbo7.github.io/about.html) is licensed under [CC
-# BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1)"
 listing:
   - id: pages
     contents: pages

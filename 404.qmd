@@ -7,11 +7,7 @@ toc: false
 comments: false
 ---
 
-<!-- I have disabled comments since for some reason, this page displays the incorrect comment section. It was previously displaying the comment section relating to using PyTorch with Mac GPUs. -->
-
-<!-- _Alternatively_, head on over to the [ForBlog](forblog/index.qmd), play in the [App Playground](web_apps/index.qmd), or you know, head to home sweet [home](index.qmd). -->
-
-All that's left to do is to head on over to the [ForBlog](updates/index.qmd), play in the [App Playground](extended_topics/index.qmd), or you know, head to home sweet [home](index.qmd).
+Try the [Updates](updates/index.qmd), [Research](research/index.qmd), or head back [home](index.qmd).
 
 <!-- Make the font size of the ghost larger -->
 :::{.animate__animated .animate__jackInTheBox .animate__delay-5s .animate__faster}

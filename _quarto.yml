@@ -7,7 +7,6 @@ project:
   render:
     - "**/*.qmd"
     - "**/*.ipynb"
-    - "!updates/posts_working/**"
     - "!extended_posts/pages_working/**"
 
 metadata-files:

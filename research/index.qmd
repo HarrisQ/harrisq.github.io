@@ -1,8 +1,6 @@
 ---
 title: Research #'{{< animate bounceInDown "Research" duration-faster >}}'
 comments: false
-# margin-header: "[Research](https://harrisq.github.io/research/) © 2024 by [Harris Quach](https://forbo7.github.io/about.html) is licensed under [CC
-# BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/?ref=chooser-v1)"
 format:
   html:
     page-layout: full

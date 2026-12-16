@@ -12,7 +12,7 @@ format:
       html:
         link-external-icon: true
         link-external-newwindow: true
-        link-external-filter: '^(?:http:|https:)\/\/forbo7\.github\.io\/'
+        link-external-filter: '^(?:http:|https:)\/\/harrisq\.github\.io\/'
         # Link color not working.
         linkcolor: rebeccapurple
         # Global callout appearance not working.
