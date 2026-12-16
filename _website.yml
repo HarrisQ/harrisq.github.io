@@ -6,7 +6,7 @@ website:
   description: "Harris Quach — Assistant Professor, Center for Biostatistics and Epidemiology at Temple University, developing dimension reduction methods for biomedical and complex data."
   favicon: favicon.ico
 #  favicon: cover.png
-  image: images/profile_4_2.png
+  image: images/profile_4_2.jpg
   back-to-top-navigation: true
   navbar:
     # Currently have set pinned to true because it isn't smooth.
@@ -57,7 +57,7 @@ website:
     right: "[Feedback](https://harrisq.github.io/feedback.html) | Website made with [Quarto](https://quarto.org/)"
   open-graph:
     description: "Harris Quach — Assistant Professor, Center for Biostatistics and Epidemiology at Temple University, developing dimension reduction methods for biomedical and functional data."
-    image: images/profile_4_2.png
+    image: images/profile_4_2.jpg
   comments:
     giscus:
       repo: HarrisQ/harrisq.github.io

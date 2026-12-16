@@ -5,6 +5,13 @@ comments: false
 # Can't seem to get ToC working.
 toc: false
 listing:
+  - id: news
+    contents: ../news.yml
+    type: custom
+    template: ../_templates/news.ejs
+    sort: "date desc"
+    date-format: "MMM YYYY"
+    page-size: 15
   - id: posts
     contents: posts
     sort: 
@@ -47,24 +54,16 @@ twitter-card:
   description: ""
 ---
 
-Here you can find general updates about my work and research.
+Short news items are listed first, followed by longer posts.
 
-<!-- {{< animate fadeInDown 'Here you can find updates about my work and research.' >}} -->
+## News
 
-::::{.animate__animated .animate__slideInLeft .animate__duration-250ms}
-
-<!-- ### Featured Posts
-:::{#featured}
+::: {#news}
 :::
 
-<br></br>
---- -->
+<br>
 
-<br></br>
+## Posts {#posts-heading}
 
-<!-- ### All Posts -->
 :::{#posts}
 :::
- 
-
-::::

@@ -1,0 +1,49 @@
+# ------------------------------------------------------------------
+# NEWS — the short, one-line updates shown on the home page and the
+# Updates page. To post: copy a block, edit it, put it at the top.
+#
+#   date:     YYYY-MM-DD (shown as "Mon YYYY"; newest sorts first)
+#   when:     (optional) text to show instead of the date, e.g. "2026"
+#   headline: bold lead-in — who/what
+#   text:     the rest of the sentence
+#   venue:    (optional) journal, conference, or place — shown in italics
+#   link:     (optional) URL or site path, e.g. updates/posts/my-post.qmd
+#   label:    (optional) link text, default "Read more"
+# ------------------------------------------------------------------
+
+- date: 2026-04-20
+  headline: Invited talk
+  text: "\"A Natural Projection for Supervised Feature Extraction\", with an application to electrocardiograms in chronic kidney disease"
+  venue: Bryn Mawr
+  link: talks/2026/bryn_mawr/bryn_mawr_2026_april_final.html
+  label: Slides
+
+- date: 2026-01-01
+  when: "2026"
+  headline: New paper
+  text: on the acute effects of smoking and vaping on vascular function, measured with quantitative MRI
+  venue: Journal of Magnetic Resonance Imaging
+  link: updates/posts/ecig_vascular_effects.qmd
+  label: Read the summary
+
+- date: 2025-09-01
+  headline: Joined Temple University
+  text: as an Assistant Professor in the Center for Biostatistics and Epidemiology, Lewis Katz School of Medicine
+
+- date: 2024-08-04
+  headline: Talk
+  text: on functional sliced inverse regression via informed basis expansions
+  venue: Joint Statistical Meetings 2024, Portland
+
+- date: 2024-07-17
+  headline: Talk
+  text: on functional sliced inverse regression via informed basis expansions
+  venue: EcoSta 2024, Beijing
+
+- date: 2023-03-01
+  when: "2023"
+  headline: Paper published
+  text: "\"On Forward Sufficient Dimension Reduction for Categorical and Ordinal Responses\" (with Bing Li)"
+  venue: Electronic Journal of Statistics
+  link: https://doi.org/10.1214/23-EJS2122
+  label: Read the paper

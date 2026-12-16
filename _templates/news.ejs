@@ -1,0 +1,8 @@
+<ul class="news-list list">
+<% for (const item of items) { %>
+  <li <%= metadataAttrs(item) %>>
+    <span class="news-when listing-date"><%= item.when || item.date %></span>
+    <span class="news-what"><strong><%= item.headline %></strong> <%= item.text %><% if (item.venue) { %>, in <em><%= item.venue %></em><% } %>.<% if (item.link) { %> <a href="<%- item.link %>"><%= item.label || "Read more" %></a><% } %></span>
+  </li>
+<% } %>
+</ul>
