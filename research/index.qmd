@@ -25,17 +25,11 @@ Here you can find my ongoing and past research, projects, and presentations.
 
 :::{.panel-tabset}
 
-# Research
+# Publications
 
+Selected work; see [Google Scholar](https://scholar.google.com/citations?user=2hH69DkAAAAJ&hl=en) for a complete list. Click an entry to show its abstract.
 
-### Methodology
-
-* Quach, H., Yang, W, and Guo, W. "Adaptive Knot Selection for Refined Functional Sliced Inverse Regression". 2024. Ongoing
-
-* Quach, H., Yang, W, and Guo, W. "Refining Functional Sliced Inverse Regression Using Informed Basis Expansions". 2024. Manuscript.
-
-* Quach, H. and Li, B. "On Forward Sufficient Dimension Reduction for Categorical and Ordinal Responses". Electron. J. Statist. 17 (1) 980 - 1006, 2023. https://doi.org/10.1214/23-EJS2122. [Link](https://projecteuclid.org/journals/electronic-journal-of-statistics/volume-17/issue-1/On-forward-sufficient-dimension-reduction-for-categorical-and-ordinal-responses/10.1214/23-EJS2122.full?tab=ArticleLink). [supplement](supplements/supplementary_materials_opcg.pdf)
-
+{{< publications publications.bib highlight="Quach" >}}
 
 <!-- ### Collaborations -->
 

@@ -1,7 +1,6 @@
 ---
 title: "New Paper: Acute Effects of Smoking and Vaping on Vascular Function via Quantitative MRI"
-date: "2026-01-01"
-# TODO: Update to exact publication date if known
+date: "2026-07-07"
 author: "Harris Quach"
 description: "Our prospective crossover study quantifying the acute vascular effects of e-cigarettes vs. tobacco cigarettes via quantitative MRI is now published in JMRI."
 categories:

@@ -40,3 +40,24 @@
   .news-list li { grid-template-columns: 1fr; gap: .15rem; }
   .home-band { padding: 1.75rem .75rem 1rem; }
 }
+
+/* ---------- Publications (shortcode in _extensions/harrisq/publications) ---------- */
+.publications { max-width: 60rem; }
+.pub-tools { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; justify-content: space-between; color: #6c6a63; }
+.pub-year h4 { margin: 1.75rem 0 .5rem; padding-bottom: .25rem; border-bottom: 1px solid #dfd7ca; color: #990000; font-weight: 700; }
+details.pub, .pub-flat { border-bottom: 1px solid #eee8de; }
+details.pub > summary, .pub-flat { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); gap: .75rem; padding: .6rem .25rem; list-style: none; }
+details.pub > summary { cursor: pointer; }
+details.pub > summary::-webkit-details-marker { display: none; }
+details.pub > summary:hover { background: #f8f5f0; }
+details.pub > summary .pub-cite::after { content: " ▸"; color: #8e8c84; }
+details.pub[open] > summary .pub-cite::after { content: " ▾"; }
+.pub-type { align-self: start; justify-self: start; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: #325d88; background: #eef3f8; border-radius: .25rem; padding: .15rem .45rem; margin-top: .15rem; }
+.pub-cite { color: #212529; }
+.pub-title { color: #011F5B; font-weight: 600; }
+.pub-abs { margin: 0 .25rem .9rem calc(6.5rem + 1rem); font-size: .93rem; color: #3e3f3a; }
+.pub-links { margin-bottom: 0; }
+@media (max-width: 576px) {
+  details.pub > summary, .pub-flat { grid-template-columns: minmax(0, 1fr); gap: .2rem; }
+  .pub-abs { margin-left: .25rem; }
+}
