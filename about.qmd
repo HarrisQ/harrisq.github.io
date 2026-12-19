@@ -3,7 +3,7 @@ title: "{{< animate fadeIn 'Harris Quach' duration=faster >}}"
 about:
   id: about-harrisquach
   template: trestles
-  image: images/profile_about.jpg
+  image: images/profile_about.JPG
   image-shape: rounded
   links:
     - icon: github
